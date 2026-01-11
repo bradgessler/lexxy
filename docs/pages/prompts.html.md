@@ -1,6 +1,6 @@
 ---
 title: Prompts
-layout: default
+layout: layout
 parent: Configuration
 nav_order: 1
 has_children: true

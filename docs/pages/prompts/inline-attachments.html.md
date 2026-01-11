@@ -1,6 +1,6 @@
 ---
 title: Custom attachments with inline loading
-layout: default
+layout: layout
 parent: Prompts
 grand_parent: Configuration
 nav_order: 1

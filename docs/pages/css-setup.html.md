@@ -1,6 +1,6 @@
 ---
 title: CSS Setup
-layout: default
+layout: layout
 parent: Installation
 nav_order: 1
 ---

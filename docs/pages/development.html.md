@@ -1,6 +1,6 @@
 ---
 title: Development
-layout: default
+layout: layout
 nav_order: 5
 ---
 
@@ -27,12 +27,10 @@ The sandbox app is available at http://localhost:3000. There is also a CRUD exam
 To run the documentation site locally:
 
 ```bash
-cd docs
-bundle install
-bundle exec jekyll serve
+bin/docs
 ```
 
-The docs will be available at http://localhost:4000/lexxy/.
+The docs will be available at http://localhost:8080/.
 
 ## Release
 

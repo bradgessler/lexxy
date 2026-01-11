@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+set -e
+
+cd "$(dirname "$0")/../docs"
+bundle check || bundle install
+exec bundle exec sitepress server "$@"

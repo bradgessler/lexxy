@@ -1,6 +1,6 @@
 ---
 title: Events
-layout: default
+layout: layout
 nav_order: 4
 ---
 

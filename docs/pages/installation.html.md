@@ -1,6 +1,6 @@
 ---
 title: Installation
-layout: default
+layout: layout
 nav_order: 2
 has_children: true
 ---

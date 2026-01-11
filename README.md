@@ -16,7 +16,7 @@ A modern rich text editor for Rails.
 - Preview attachments like PDFs and Videos in the editor.
 - Works seamlessly with Action Text, generating the same canonical HTML format it expects for attachments.
 
-![Lexxy editor screenshot](docs/images/home.screenshot.png)
+![Lexxy editor screenshot](docs/pages/images/home.screenshot.png)
 
 ## Documentation
 

@@ -1,6 +1,6 @@
 ---
 title: Configuration
-layout: default
+layout: layout
 nav_order: 3
 has_children: true
 ---

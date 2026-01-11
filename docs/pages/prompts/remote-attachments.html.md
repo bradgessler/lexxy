@@ -1,6 +1,6 @@
 ---
 title: Custom attachments with remote loading
-layout: default
+layout: layout
 parent: Prompts
 grand_parent: Configuration
 nav_order: 2

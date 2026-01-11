@@ -1,6 +1,6 @@
 ---
 title: Remote filtering
-layout: default
+layout: layout
 parent: Prompts
 grand_parent: Configuration
 nav_order: 4
